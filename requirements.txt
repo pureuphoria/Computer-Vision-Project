@@ -36,4 +36,8 @@ soupsieve==2.9.2
 typing_extensions==4.15.0
 tzdata==2026.4
 tzlocal==5.4.4
+<<<<<<< HEAD
 urllib3==2.8.0
+=======
+urllib3==2.8.0
+>>>>>>> bf78975c61060c0501aaa425709106dd6b3a61bc
